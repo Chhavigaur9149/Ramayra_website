@@ -2,20 +2,27 @@
 @tailwind components;
 @tailwind utilities;
 
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 .nav {
   display: flex;
   justify-content: space-around;
   height: 100px;
+  width: 100%;
   
    background-color:white
 
 }
 .ramayralogo{
   height: 100px;
-  width: 350px;
+  width: 400px;
   
   
 }
+
 .logo-text{
   font-size: 40px;
   font-weight: 500;
@@ -40,7 +47,7 @@ font-size: large;
 .h2:hover{
 
 color: #a93226;
-font-size: 30px;
+font-size: 20px;
 
 
 }
@@ -254,7 +261,7 @@ button:hover {
   color: #222;
   font-family: Arial, Helvetica, sans-serif;
   max-width: 900px;
-  padding: 40px;
+  padding: 20px;
 }
 .home-section{
   background-color: rgb(116, 160, 178);
@@ -268,7 +275,7 @@ button:hover {
   cursor: pointer;
 }
 .iot-approach h2{
-  font-size: 30px;
+  font-size: 20px;
   text-align: center;
   color: #a93226;
   margin-bottom: 30px;
@@ -311,7 +318,8 @@ margin: 80px auto;
       width: 100%;
       max-width: 1000px;
       height: 450px;
-      margin: auto;
+      margin: 40px auto;
+ 
       border-radius: 10px;
       overflow: hidden;
       box-shadow: 0 10px 30px rgba(0,0,0,0.2);
@@ -319,14 +327,14 @@ margin: 80px auto;
 
 
     .service-dropdown {
-  position: absolute;
+  position:absolute;
   top: 45px;
   left: -200px;
   width: 900px;
   background: #fff;
   box-shadow: 0 10px 30px rgba(0,0,0,0.15);
   display: none;
-  padding: 25px;
+  padding: 5px;
   border-radius: 6px;
 }
 /* 🔴 SMALL RECTANGLE ONLY FOR SERVICES */
@@ -356,7 +364,8 @@ margin: 80px auto;
 /* Columns */
 .service-col {
   flex: 1;
-  padding: 0 15px;
+  padding: 0 10px;
+
 }
 
 .service-col h4 {
@@ -365,17 +374,116 @@ margin: 80px auto;
 }
 
 .service-col p {
-  font-size: 14px;
+  font-size: 12px;
   color:gray ;
   margin: 6px 0;
 }
 .menu {
   display: flex;
-  gap: 30px;
+  gap: 20px;
   list-style: none;
   position: relative;
 }
 
 .menu-item {
   position: relative;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+@media(max-width: 600px){
+  .career-jobs {
+    grid-template-columns: 1fr;
+  }
+  .career-container {
+  
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 20px;
+
+    .career-text {
+      margin-bottom: 30px;
+    }
+  }
+}
+@media(max-width: 600px){
+.contact{
+  margin: 20px 20px;
+}
+  }
+@media(max-width:600px) {
+    .logo-card{
+      margin: 20px 20px;
+    }
+  
+}  
+@media(max-width:600px){
+  .service-dropdown{
+  max-width: 350px;
+ 
+  flex-wrap: wrap;
+
+  }
+  
+}
+@media(max-width:600px) {
+  .nav{
+    justify-content: space-between;
+padding: 0px ; }
+.ramayralogo{ width: 150px; height: auto; } 
+.logo-text{ font-size: 24px; } 
+.menu { flex-direction: column;
+ gap: 5px;
+ width: 100%;
+  }
+}
+@media(max-width:600px) {
+  .footer-box{
+    margin: 20px 20px;
+
+  }
+  .footer-social{
+    padding: 20px 20px;
+
+  }
+}
+@media(max-width:600px) {
+  .home-container{
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 20px 0px;
+   
+   
+  }
+  .home-p{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .home-text{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .home-container img{
+    width: 100%;
+    height: auto;
+  }
+  .contact-card{
+    width: 100%;
+    padding: 20px;
+  }
+  .map-container{
+    height: 300px;
+  }
 }

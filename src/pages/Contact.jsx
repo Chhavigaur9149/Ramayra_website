@@ -3,6 +3,7 @@ import React from 'react'
 const Contact = () => {
   return (
    <>
+   <div className='contact-banner'>
    <div className='contact'>
     <h1 className='contact-us'>Contact-Us</h1>
     <p className='contact-p'>Have queries? please fill up the contact details below to get in touch with us promptly.</p>
@@ -31,6 +32,7 @@ const Contact = () => {
           allowfullscreen=""
           loading="lazy">
         </iframe>
+        </div>
         </div>
 
         <footer className='footer'>

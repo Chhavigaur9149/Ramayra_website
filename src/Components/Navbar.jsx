@@ -3,7 +3,7 @@ import { NavLink, useNavigate } from 'react-router-dom'
 
 const Navbar = () => {
   return (
-    <div className=' nav flex  items-center justify-between  height-'>
+    <div className=' nav flex  items-center justify-between '>
        
         <img className='ramayralogo' src='/ramayra.jpeg' alt='ramayra'/>
         <NavLink to='/'><h2 className='h2'>Home</h2></NavLink>
@@ -12,7 +12,7 @@ const Navbar = () => {
          
     <li class=" h2 menu-item active-service">
       <a href="services.html">Services</a>
-      <div class="service-dropdown">
+      <div className="service-dropdown">
         <div class="service-col">
           <h4>Enterprise IT Solutions</h4>
           <p>Enterprise Content Management</p>

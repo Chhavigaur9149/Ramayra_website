@@ -2,7 +2,7 @@ import React from "react";
 
 const Home = () => {
   return (
-    <div>
+    <div className="home">
       <section className="home-section">
      <div className="home-container">
       <img src="/homeimg1.png" alt="homeimg1" />
@@ -61,7 +61,7 @@ Data collection and automated analysis to send alerts and reports<br/>
 
           </div>
       </div>
-
+ <div className="home-container">
 <section class="iot-approach">
   <h2>Our approach to IoT Solutions</h2>
 
@@ -93,6 +93,7 @@ Data collection and automated analysis to send alerts and reports<br/>
 
   </div>
 </section>
+</div>
 
 
 
